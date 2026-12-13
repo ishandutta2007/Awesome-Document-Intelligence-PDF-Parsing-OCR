@@ -137,6 +137,9 @@ The following open-source tools and libraries power state-of-the-art document pa
 23. **[Kraken](https://github.com/mittagessen/kraken)** [![Stars](https://img.shields.io/github/stars/mittagessen/kraken?style=social&color=white)](https://github.com/mittagessen/kraken/stargazers)  
     *Turnkey OCR and Handwritten Text Recognition (HTR) system optimized for historical documents, non-Latin scripts, and complex bidirectional manuscripts.*
 
+24. **[ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)** [![Stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=social&color=white)](https://github.com/arpitpatel25/ReadAnyDoc/stargazers)  
+    *Apache-2.0 Python library, CLI, HTTP API and MCP server that turns PDFs, scans and Office files into Markdown, tables and schema-based JSON with page and word citations, using local layout and OCR models plus a vision model on your own key.*
+
 ---
 
 ## 🛠️ Recommended Architecture & RAG Frameworks
